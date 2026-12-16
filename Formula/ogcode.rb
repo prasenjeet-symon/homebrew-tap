@@ -5,21 +5,21 @@
 class Ogcode < Formula
   desc "Agentic coding assistant with web UI"
   homepage "https://github.com/prasenjeet-symon/ogcode"
-  version "0.66.0"
+  version "0.67.0"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.66.0/ogcode_0.66.0_darwin_x86_64.tar.gz"
-      sha256 "44c6d85276976a8363f60d460312220c4908d7b4cfe1840e25b4581e39ecdc73"
+      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.67.0/ogcode_0.67.0_darwin_x86_64.tar.gz"
+      sha256 "c472eabacb40b8d2777ea5b92b15e60dd6e32e83825435d4c48fb7a2f4ce8162"
 
       define_method(:install) do
         bin.install "ogcode"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.66.0/ogcode_0.66.0_darwin_arm64.tar.gz"
-      sha256 "bc9170126517328c69c78c728ff02467c29897fb473d146b4d53eb3db0a9c345"
+      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.67.0/ogcode_0.67.0_darwin_arm64.tar.gz"
+      sha256 "616adf9dd898195f0cd18400b455d6895784ae1e9effaab86b47f0dbf1dfef3b"
 
       define_method(:install) do
         bin.install "ogcode"
@@ -29,15 +29,15 @@ class Ogcode < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.66.0/ogcode_0.66.0_linux_x86_64.tar.gz"
-      sha256 "e1a5321b81ce69d164ae95efcbcedf48035f7fccaba61b09077361fdbbdf2e84"
+      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.67.0/ogcode_0.67.0_linux_x86_64.tar.gz"
+      sha256 "283d94b412fe135791af983f45d3cecc1a8cc6114ca211b102c0a389f6af90cf"
       define_method(:install) do
         bin.install "ogcode"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.66.0/ogcode_0.66.0_linux_arm64.tar.gz"
-      sha256 "b059f81806f003badbf1382d4dbb2f3deb23ce3992de31e405879129ec68c41d"
+      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.67.0/ogcode_0.67.0_linux_arm64.tar.gz"
+      sha256 "0a59e478911c3857c259afbd998598dadd1da4a01ebe6fe7d7ee21e94279057b"
       define_method(:install) do
         bin.install "ogcode"
       end
