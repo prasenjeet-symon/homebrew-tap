@@ -5,21 +5,21 @@
 class Ogcode < Formula
   desc "Agentic coding assistant with web UI"
   homepage "https://github.com/prasenjeet-symon/ogcode"
-  version "0.67.0"
+  version "0.68.0"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.67.0/ogcode_0.67.0_darwin_x86_64.tar.gz"
-      sha256 "c472eabacb40b8d2777ea5b92b15e60dd6e32e83825435d4c48fb7a2f4ce8162"
+      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.68.0/ogcode_0.68.0_darwin_x86_64.tar.gz"
+      sha256 "1cf34a33d80c6229ad36177fc2fd7a69cac8c3dd4cc714b5d4b7bfa02d4906e3"
 
       define_method(:install) do
         bin.install "ogcode"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.67.0/ogcode_0.67.0_darwin_arm64.tar.gz"
-      sha256 "616adf9dd898195f0cd18400b455d6895784ae1e9effaab86b47f0dbf1dfef3b"
+      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.68.0/ogcode_0.68.0_darwin_arm64.tar.gz"
+      sha256 "c0edac620e5859461848ffd27e48e6106965a8b42bdaa2e2cb0e05d7029c591b"
 
       define_method(:install) do
         bin.install "ogcode"
@@ -29,15 +29,15 @@ class Ogcode < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.67.0/ogcode_0.67.0_linux_x86_64.tar.gz"
-      sha256 "283d94b412fe135791af983f45d3cecc1a8cc6114ca211b102c0a389f6af90cf"
+      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.68.0/ogcode_0.68.0_linux_x86_64.tar.gz"
+      sha256 "16533dfc1a90093e4daa3cb4df49ae83e0b26cd0141369c065379f1c7da0f801"
       define_method(:install) do
         bin.install "ogcode"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.67.0/ogcode_0.67.0_linux_arm64.tar.gz"
-      sha256 "0a59e478911c3857c259afbd998598dadd1da4a01ebe6fe7d7ee21e94279057b"
+      url "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.68.0/ogcode_0.68.0_linux_arm64.tar.gz"
+      sha256 "0be99a85ac795bf12d0e3006bcaa39ba4f107b08c1c6e4e468164f2784f8ce7c"
       define_method(:install) do
         bin.install "ogcode"
       end
@@ -45,10 +45,10 @@ class Ogcode < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       ogcode installed! Run `ogcode --help` to get started.
 
-      Web search is built in and enabled by default — nothing else to install.
+      Web search is built in and enabled by default; nothing else to install.
     EOS
   end
 
